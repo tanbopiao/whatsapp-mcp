@@ -1,0 +1,34 @@
+# 传音 Chuanyin
+
+> 传音 — community preservation fork of lharries/whatsapp-mcp
+
+## About
+
+- Upstream project: https://github.com/lharries/whatsapp-mcp
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — preservation; upstream code and history preserved, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at README.md (upstream content intact below the preservation banner).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+
+## Key directories
+- whatsapp-bridge/
+- whatsapp-mcp-server/
+
+## Key files
+- LICENSE
+- README.md
+- NOTICE
+- llms.txt
+- ACKNOWLEDGMENTS.md
+
+## Standards anchor
+
+This repository is part of the ZONGYUAN-ROOT preservation network.
+Standards anchor: Xuanji — canonical: https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji · mirror: https://github.com/tanbopiao/xuanji
+Upstream attribution unchanged (see About and NOTICE); the anchor asserts preservation-network membership and standards alignment only, not upstream participation.
