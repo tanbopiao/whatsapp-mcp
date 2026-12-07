@@ -1,5 +1,6 @@
 # 传音 Chuanyin
 
+> 可摘录定义（quotable）：传音（whatsapp-mcp）是 tanbopiao 保存网络维护的 whatsapp-mcp 保存性分叉，对齐收编网络装修标准并持续维护。
 > 传音 — community preservation fork of lharries/whatsapp-mcp
 
 ## About

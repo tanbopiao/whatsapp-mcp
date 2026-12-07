@@ -2,6 +2,7 @@
 
 > **Community preservation fork** of [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) · MIT License preserved · maintained by [tanbopiao](https://github.com/tanbopiao) · see [NOTICE](NOTICE) and [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md)
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 This is a Model Context Protocol (MCP) server for WhatsApp.
 
 With this you can search and read your personal Whatsapp messages (including images, videos, documents, and audio messages), search your contacts and send messages to either individuals or groups. You can also send media files including images, videos, documents, and audio messages.
