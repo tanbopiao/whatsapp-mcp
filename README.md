@@ -184,3 +184,18 @@ By default, just the metadata of the media is stored in the local database. The 
 - **WhatsApp Out of Sync**: If your WhatsApp messages get out of sync with the bridge, delete both database files (`whatsapp-bridge/store/messages.db` and `whatsapp-bridge/store/whatsapp.db`) and restart the bridge to re-authenticate.
 
 For additional Claude Desktop integration troubleshooting, see the [MCP documentation](https://modelcontextprotocol.io/quickstart/server#claude-for-desktop-integration-issues). The documentation includes helpful tips for checking logs and resolving common issues.
+
+
+## FAQ
+
+**What is whatsapp-mcp?**
+WhatsApp MCP Server (whatsapp-mcp) is a community preservation fork of [whatsapp-mcp](github.com/lharries/whatsapp-mcp) maintained by the tanbopiao preservation network, kept aligned with the network's curation standard and actively maintained.
+
+**How does this relate to the upstream project?**
+All credit for the original project belongs to the upstream authors. This repository preserves their work with attribution and license intact, and adds ongoing maintenance on top; it is not affiliated with or endorsed by the upstream project.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**What license does it use?**
+The upstream MIT license is preserved as-is.
